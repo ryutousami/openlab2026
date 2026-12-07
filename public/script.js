@@ -46,7 +46,7 @@
   window.addEventListener('scroll', updateHeader, { passive: true });
   updateHeader();
   if (!('IntersectionObserver' in window)) return;
-  const selectors = '.greeting-heading h2, .greeting-photo, .greeting, .section-heading h2, .facts > div, .timeline > li, .venue-slideshow, .access-map, .registration-inner > div';
+  const selectors = '.greeting-heading h2, .greeting-photo, .greeting, .section-heading h2, .facts > div, .timeline > li, .exhibit-list > li, .venue-slideshow, .access-map, .registration-inner > div';
   const targets = [...document.querySelectorAll(selectors)];
   let observer;
   function setup() {
