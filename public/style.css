@@ -422,3 +422,29 @@ nav>a[aria-current="page"]:after{transform:scaleX(1)}
 .exhibit-list>li{grid-template-columns:1fr;gap:4px;padding-block:14px}
 .exhibit-title{font-size:17px}.exhibit-author{font-size:15px}
 }
+
+/* Booklet page: the PDF viewer itself, with the cover as its fallback for
+   browsers that cannot render a PDF inline. */
+.booklet .section-heading h1{font-size:42px;letter-spacing:.04em;line-height:1.65}
+.booklet-lead{font-size:16px;margin-top:28px;line-height:1.8;font-weight:700}
+.booklet-title{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:0}
+.booklet-open{font-size:13px;border-bottom:1px solid var(--ink);padding-bottom:4px;white-space:nowrap}
+.booklet-open:hover{color:var(--blue);opacity:1}
+.booklet-viewer{display:block;width:100%;height:clamp(460px,52vw,760px);border:1px solid var(--line);background:#f0f5f7}
+.booklet-fallback{margin:0;padding:28px;font-size:15px;line-height:1.9;color:var(--muted)}
+.booklet-fallback .text-link{display:block;width:max-content;color:var(--ink)}
+@media(min-width:761px){.booklet-lead{font-size:20px;margin-top:22px}}
+@media(max-width:760px){
+.booklet-viewer{height:70vh;margin-top:26px}
+.booklet-lead{font-size:18px;margin-top:18px}
+.booklet .section-heading h1{font-size:34px}
+.booklet-title{gap:14px}.booklet-open{font-size:14px}
+}
+
+/* Narrow-screen navigation: keep the wrapped rows flowing left instead of
+   stranding the CTA at the right edge. */
+@media(max-width:760px){
+.nav-cta{margin-left:0}
+nav{gap:9px 13px}
+}
+@media(max-width:400px){nav{font-size:13px;gap:8px 11px}}
